@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 600px)" srcset="assets/alice-mobile.svg"><img width="100%" src="assets/alice.svg" alt="Alice Silva • Desenvolvimento web e IoT • Engenharia Elétrica • Brasília, DF"></picture>
 
-<p align="center"><a href="https://www.woatec.com.br"><b>WOA TEC ↗</b></a> &nbsp; · &nbsp; <a href="https://www.woatalk.com.br/aulasaovivo"><b>WOA Talk ↗</b></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/maria-alice-66a314119/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp; <a href="https://www.woatec.com.br"><b>WOA TEC ↗</b></a> &nbsp; · &nbsp; <a href="https://www.woatalk.com.br/aulasaovivo"><b>WOA Talk ↗</b></a></p>
 
 <picture><source media="(max-width: 600px)" srcset="assets/sec0-mobile.svg"><img width="100%" src="assets/sec0.svg" alt="01 / Sobre mim"></picture>
 
